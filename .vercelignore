@@ -1,6 +1,6 @@
 master-clean/
 scratch/
-*.pdf
+/*.pdf
 *.ics
 invoice*.html
 receipt*.html
